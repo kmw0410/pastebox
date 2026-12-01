@@ -18,7 +18,7 @@ jobs:
       - name: Read deployment Go version
         id: go
         run: sed -n 's/^FROM golang:\([0-9.]*\)-.*/version=\1/p' Dockerfile >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
         with:
           go-version: ${{ steps.go.outputs.version }}
           cache-dependency-path: go.sum
@@ -52,7 +52,7 @@ jobs:
       - name: Read deployment Go version
         id: go
         run: sed -n 's/^FROM golang:\([0-9.]*\)-.*/version=\1/p' Dockerfile >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
         with:
           go-version: ${{ steps.go.outputs.version }}
           cache-dependency-path: go.sum
@@ -69,7 +69,7 @@ jobs:
       - name: Read deployment Go version
         id: go
         run: sed -n 's/^FROM golang:\([0-9.]*\)-.*/version=\1/p' Dockerfile >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
         with:
           go-version: ${{ steps.go.outputs.version }}
           cache-dependency-path: go.sum
